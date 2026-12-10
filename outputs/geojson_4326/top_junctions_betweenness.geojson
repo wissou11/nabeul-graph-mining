@@ -1,0 +1,23 @@
+{
+"type": "FeatureCollection",
+"name": "top_junctions_betweenness",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "betweenness": 0.1534, "degree": 3, "dist_forest_m": 2641.0071, "dist_urban_m": 0.0, "rank": 1 }, "geometry": { "type": "Point", "coordinates": [ 10.590824, 36.645575 ] } },
+{ "type": "Feature", "properties": { "betweenness": 0.15209, "degree": 3, "dist_forest_m": 2617.23353, "dist_urban_m": 0.0, "rank": 2 }, "geometry": { "type": "Point", "coordinates": [ 10.590949, 36.645351 ] } },
+{ "type": "Feature", "properties": { "betweenness": 0.15002, "degree": 3, "dist_forest_m": 2775.94702, "dist_urban_m": 1169.48665, "rank": 3 }, "geometry": { "type": "Point", "coordinates": [ 10.853842, 36.765358 ] } },
+{ "type": "Feature", "properties": { "betweenness": 0.14996, "degree": 3, "dist_forest_m": 2910.41098, "dist_urban_m": 1239.03627, "rank": 4 }, "geometry": { "type": "Point", "coordinates": [ 10.852566, 36.762838 ] } },
+{ "type": "Feature", "properties": { "betweenness": 0.14986, "degree": 3, "dist_forest_m": 2610.884, "dist_urban_m": 948.73742, "rank": 5 }, "geometry": { "type": "Point", "coordinates": [ 10.854978, 36.767409 ] } },
+{ "type": "Feature", "properties": { "betweenness": 0.14982, "degree": 3, "dist_forest_m": 2560.56814, "dist_urban_m": 888.85516, "rank": 6 }, "geometry": { "type": "Point", "coordinates": [ 10.855367, 36.768 ] } },
+{ "type": "Feature", "properties": { "betweenness": 0.13241, "degree": 4, "dist_forest_m": 2479.44941, "dist_urban_m": 597.64067, "rank": 7 }, "geometry": { "type": "Point", "coordinates": [ 10.826192, 36.725664 ] } },
+{ "type": "Feature", "properties": { "betweenness": 0.12516, "degree": 3, "dist_forest_m": 2748.37076, "dist_urban_m": 1034.47063, "rank": 8 }, "geometry": { "type": "Point", "coordinates": [ 10.851029, 36.76012 ] } },
+{ "type": "Feature", "properties": { "betweenness": 0.12512, "degree": 3, "dist_forest_m": 2694.07195, "dist_urban_m": 990.82327, "rank": 9 }, "geometry": { "type": "Point", "coordinates": [ 10.850618, 36.7592 ] } },
+{ "type": "Feature", "properties": { "betweenness": 0.12464, "degree": 3, "dist_forest_m": 2573.81316, "dist_urban_m": 646.35163, "rank": 10 }, "geometry": { "type": "Point", "coordinates": [ 10.841022, 36.745241 ] } },
+{ "type": "Feature", "properties": { "betweenness": 0.12463, "degree": 3, "dist_forest_m": 2537.58784, "dist_urban_m": 591.87183, "rank": 11 }, "geometry": { "type": "Point", "coordinates": [ 10.841927, 36.74659 ] } },
+{ "type": "Feature", "properties": { "betweenness": 0.12426, "degree": 4, "dist_forest_m": 2825.57262, "dist_urban_m": 1147.58628, "rank": 12 }, "geometry": { "type": "Point", "coordinates": [ 10.831614, 36.732571 ] } },
+{ "type": "Feature", "properties": { "betweenness": 0.12416, "degree": 4, "dist_forest_m": 2974.46503, "dist_urban_m": 1376.54292, "rank": 13 }, "geometry": { "type": "Point", "coordinates": [ 10.835564, 36.73761 ] } },
+{ "type": "Feature", "properties": { "betweenness": 0.12387, "degree": 3, "dist_forest_m": 2478.75187, "dist_urban_m": 675.00015, "rank": 14 }, "geometry": { "type": "Point", "coordinates": [ 10.845332, 36.751267 ] } },
+{ "type": "Feature", "properties": { "betweenness": 0.1238, "degree": 3, "dist_forest_m": 2523.11872, "dist_urban_m": 781.41732, "rank": 15 }, "geometry": { "type": "Point", "coordinates": [ 10.847524, 36.754358 ] } }
+]
+}

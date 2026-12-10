@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "s6_bridge_vs_control",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "role": "critical bridge", "length_m": 688.533, "road_id": 18422, "lost_pairs": 7981, "lost_pct": 2.237, "S_edge": 0.997 }, "geometry": { "type": "LineString", "coordinates": [ [ 10.391654, 36.598633 ], [ 10.391533, 36.597947 ], [ 10.391268, 36.594966 ], [ 10.391113, 36.594299 ], [ 10.390873, 36.593785 ], [ 10.390354, 36.59324 ], [ 10.389974, 36.592892 ], [ 10.389844, 36.592791 ] ] } },
+{ "type": "Feature", "properties": { "role": "similar-length non-bridge", "length_m": 688.555, "road_id": 21565, "lost_pairs": 0, "lost_pct": 0.0, "S_edge": 1.0 }, "geometry": { "type": "LineString", "coordinates": [ [ 10.881352, 36.96372 ], [ 10.888167, 36.960789 ] ] } }
+]
+}
